@@ -6,3 +6,5 @@
 ![اتجاه حركة القطار فوق الجسر](Train-Direction-Preview.jpg)
 
 [المصدر: Jomin Thach على Pexels](https://www.pexels.com/video/urban-train-crossing-elevated-bridge-in-city-36192482/) · أضفنا الأسهم ومفتاح الألوان.
+
+[اختبار التشغيل الكامل](test_motion_cli.py) يولّد فيديوهات MP4 تجريبية ويتحقق من الفيديو الناتج وتوقيت CSV ومن عدم تسجيل حركة وهمية في المشهد الثابت.

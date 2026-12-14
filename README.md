@@ -15,7 +15,8 @@ The bridge region was selected by hand to exclude street traffic. The arrows sho
 
 ```bash
 python -m pip install -r requirements.txt
-python motion_color.py input.mp4 annotated.mp4 measurements.csv
+mkdir out
+python motion_color.py input.mp4 out/annotated.mp4 out/measurements.csv
 python -m unittest -v
 ```
 
@@ -24,6 +25,11 @@ Optional region: `--roi X Y W H` (pixels from the top-left) and `--min-motion 0.
 ## Files
 
 - [Analyzer](motion_color.py): command-line tool.
-- [Tests](test_motion_color.py): motion, static scene and four-color legend.
+- [Unit tests](test_motion_color.py): optical-flow directions and four-color legend.
+- [CLI integration tests](test_motion_cli.py): generated MP4 fixtures, decoded output, CSV timing, false motion on static footage, and overwrite protection.
 - [Dependencies](requirements.txt): Python packages.
 - [Arabic guide](README.ar.md): translated usage context.
+
+## Keep inputs and outputs separate
+
+Place real input videos outside the repository. Put generated overlays and CSVs in the ignored `out/` directory. Keep only reviewed, credited or synthetic examples in the repo. Run the complete test suite with `python -m unittest -v`.
